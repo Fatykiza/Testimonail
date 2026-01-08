@@ -1,0 +1,117 @@
+body{
+    background-color:  #293341;;
+}
+.Testimonials {
+  display: flex;
+  flex-direction: column;
+}
+.Testimonials h2 {
+  font-size: 32px;
+  font-family: "ubutu" sans-serif;
+  font-weight: 300;
+  color: white;
+}
+.Testimonials p {
+  font-size: 16px;
+  font-family: "roboto" sans-serif;
+  font-weight: 300;
+  color: white;
+}
+.Testimonials-container {
+  text-align: center;
+}
+
+.paragraphe-testim p {
+  font-style: italic;
+  line-height: 1.6;
+  margin-top: 50px;
+}
+
+.Testimonials-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 15px;
+}
+
+.Testimonials-header .star {
+  font-size: 22px;
+  color: gold;
+}
+.tes-icone i {
+  font-size: 25px;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background-color: #22e7a1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.info img {
+  width: 85px;
+  height: 85px;
+  border: 5px solid #22e7a1;
+  border-radius: 50%;
+}
+.detail h4 {
+  font-size: 20px;
+  font-family: "ubutu" sans-serif;
+  color: white;
+}
+.detail span {
+  font-size: 16px;
+  font-family: "roboto" sans-serif;
+  font-weight: 300;
+  color: #22e7a1;
+  margin-top: 3px;
+}
+.detail h5 {
+  font-size: 16px;
+  font-family: "roboto" sans-serif;
+  font-weight: 300;
+  color: #adb5bd;
+}
+.info {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+.detail {
+  margin: 0px;
+}
+.strategy {
+  width: 700px;
+  height: 400px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-top: 4px solid #22e7a1;
+  border-radius: 20px;
+  padding: 0;
+  padding-left: 80px;
+  padding-right: 80px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+.navigation {
+  margin-top: 30px;
+}
+.droite {
+  font-size: 30px;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background-color: #22e7a1;
+  margin-left: 750px;
+}
+.gauche {
+  font-size: 30px;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background-color: #22e7a1;
+}
